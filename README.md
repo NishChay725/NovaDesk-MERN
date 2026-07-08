@@ -1,6 +1,6 @@
-# Varta Assistant 💬
+# NovaDeskAssistant 💬
 
-Varta Assistant is a production-ready, beginner-friendly MERN stack application featuring an **embeddable AI chatbot widget** for websites, interactive **visitor onboarding**, a **smart context system** (powered by the Groq API), and a clean public **admin portal** for analytics and conversation logs.
+NovaDesk Assistant is a production-ready, beginner-friendly MERN stack application featuring an **embeddable AI chatbot widget** for websites, interactive **visitor onboarding**, a **smart context system** (powered by the Groq API), and a clean public **admin portal** for analytics and conversation logs.
 
 This project is built with **simplicity** and **readability** as the first priority. It uses pure JavaScript, avoids overengineering, integrates Bootstrap for sleek responsive UI layouts, and utilizes a simple password gate for admin protection.
 
@@ -20,7 +20,7 @@ This project is built with **simplicity** and **readability** as the first prior
 ## 📁 Project Directory Structure
 
 ```text
-varta-assistant/
+novadesk-assistant/
 ├── frontend/             # React SPA (Vite, Bootstrap, Custom Router)
 │   ├── src/
 │   │   ├── components/
@@ -32,9 +32,9 @@ varta-assistant/
 │   └── index.html
 ├── server/               # Express API Backend & MongoDB Schemas
 │   ├── models/           # Mongoose schemas
-│   │   ├── Visitor.js
-│   │   ├── Conversation.js
-│   │   └── Message.js
+│   │   ├── cliet.js
+│   │   ├── Session.js
+│   │   └── ChatMessage.js
 │   ├── public/           # Hosts static assets
 │   │   └── widget.js     # Loader script embedded on client sites
 │   ├── config.js         # Hardcoded password and prompt configuration
